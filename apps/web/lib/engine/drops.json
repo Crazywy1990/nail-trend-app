@@ -1,5 +1,5 @@
 {
-  "current": "2026-w49",
+  "current": "2026-w50",
   "drops": {
     "2026-w47": {
       "label": "This week's drop",
@@ -19,6 +19,13 @@
       "hero": "mismatched-jewel-tones",
       "chosen": "auto",
       "reason": "fastest-rising sourced stat: mismatched nails +792%"
+    },
+    "2026-w50": {
+      "label": "This week's drop",
+      "date": "2026-12-07",
+      "hero": "emerald-chrome-silver-star",
+      "chosen": "auto",
+      "reason": "fastest-rising sourced stat: emerald green nails +349%"
     }
   }
 }
